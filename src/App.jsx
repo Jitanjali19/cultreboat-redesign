@@ -85,7 +85,7 @@ function Navbar({ page, navigate }) {
   const contactLink = handleNavigation('/contact')
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[#1E3A4C]/10 bg-[#F7F4EE]/95 backdrop-blur-md">
+    <header className="site-header sticky top-0 z-50 border-b border-[#1E3A4C]/10 bg-[#F7F4EE]/95 backdrop-blur-md">
       <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12">
         <Brand onClick={homeLink} />
 
@@ -186,7 +186,7 @@ function Footer({ navigate }) {
   }
 
   return (
-    <footer className="bg-[#1E3A4C] text-white">
+    <footer className="site-footer bg-[#1E3A4C] text-white">
       <div className="mx-auto grid max-w-7xl gap-12 px-5 py-12 sm:px-8 md:grid-cols-[1fr_auto] md:items-end lg:px-12 lg:py-16">
         <div>
           <a

@@ -242,16 +242,16 @@ function Home({ navigate }) {
 
   return (
     <main>
-      <section className="overflow-hidden">
+      <section className="home-hero overflow-hidden">
         <div className="mx-auto grid min-h-[min(760px,calc(100svh-76px))] max-w-7xl items-center gap-8 px-5 py-10 sm:px-8 sm:py-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10 lg:px-12 lg:py-16">
-          <div className="relative z-10">
+          <div className="hero-copy relative z-10">
             <Eyebrow>Creative studio · Delhi, India</Eyebrow>
-            <h1 className="max-w-3xl font-serif text-[clamp(2.7rem,8vw,7.1rem)] font-medium leading-[0.91] tracking-[-0.075em] text-[#1E3A4C] sm:text-[clamp(3.2rem,7.5vw,7.1rem)]">
+            <h1 className="hero-title max-w-3xl font-serif text-[clamp(2.7rem,8vw,7.1rem)] font-medium leading-[0.91] tracking-[-0.075em] text-[#1E3A4C] sm:text-[clamp(3.2rem,7.5vw,7.1rem)]">
               We build stories
               <br />
               that make brands
               <br />
-              <span className="text-[#D96B43]">matter.</span>
+              <span className="hero-title-accent text-[#D96B43]">matter.</span>
             </h1>
             <p className="mt-6 max-w-xl text-base leading-7 text-[#52656b] sm:mt-7 sm:text-lg sm:leading-8">
               Everybody loves a good story, and we love to build them. We
@@ -283,11 +283,11 @@ function Home({ navigate }) {
             </div>
           </div>
 
-          <div className="relative mx-auto w-full max-w-[530px] pb-5 lg:ml-auto">
+          <div className="hero-visual relative mx-auto w-full max-w-[530px] pb-5 lg:ml-auto">
             <div className="relative ml-auto w-[86%] overflow-hidden rounded-t-[48%] rounded-b-[1.5rem] bg-[#ebe6dc]">
               <img
                 alt="Sunlit creative studio ready for a day of ideas"
-                className="aspect-[0.9] h-full w-full object-cover"
+                className="hero-photo aspect-[0.9] h-full w-full object-cover"
                 fetchPriority="high"
                 src={photos.studio}
               />
@@ -298,7 +298,7 @@ function Home({ navigate }) {
             </div>
             <div
               aria-label="Cultre Boat sailboat emblem"
-              className="absolute bottom-0 left-0 z-10 flex aspect-square w-[37%] items-center justify-center rounded-full border-[10px] border-[#F7F4EE] bg-[#ebe6dc] shadow-sm sm:border-[14px]"
+              className="hero-emblem absolute bottom-0 left-0 z-10 flex aspect-square w-[37%] items-center justify-center rounded-full border-[10px] border-[#F7F4EE] bg-[#ebe6dc] shadow-sm sm:border-[14px]"
             >
               <svg
                 aria-hidden="true"
@@ -314,7 +314,7 @@ function Home({ navigate }) {
                 <path d="M110 33V24" stroke="#1E3A4C" strokeLinecap="round" strokeWidth="3" />
               </svg>
             </div>
-            <span className="absolute right-0 top-[8%] hidden -rotate-6 rounded-full bg-[#D96B43] px-5 py-3 font-serif text-sm italic text-white shadow-lg sm:block">
+            <span className="hero-sticker absolute right-0 top-[8%] hidden -rotate-6 rounded-full bg-[#D96B43] px-5 py-3 font-serif text-sm italic text-white shadow-lg sm:block">
               Stay curious.
             </span>
             <span className="absolute -bottom-2 right-1 font-serif text-[4.5rem] leading-none tracking-[-0.08em] text-[#1E3A4C]/10 sm:text-[6rem]">
@@ -326,7 +326,7 @@ function Home({ navigate }) {
 
       <section
         aria-labelledby="services-title"
-        className="scroll-mt-24 bg-[#1E3A4C] py-16 text-white sm:py-20 lg:py-24"
+        className="services-section scroll-mt-24 bg-[#1E3A4C] py-16 text-white sm:py-20 lg:py-24"
         id="services"
       >
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
@@ -473,7 +473,7 @@ function Home({ navigate }) {
             {visibleProjects.map((project, index) => (
               <button
                 aria-label={`Preview ${project.title}, ${project.type} concept study`}
-                className="group relative isolate min-h-[270px] overflow-hidden rounded-2xl bg-[#1E3A4C] text-left sm:min-h-[350px]"
+                className="work-card group relative isolate min-h-[270px] overflow-hidden rounded-2xl bg-[#1E3A4C] text-left sm:min-h-[350px]"
                 key={project.id}
                 onClick={(event) => openProject(project, event)}
                 type="button"
@@ -619,7 +619,7 @@ function Home({ navigate }) {
       </section>
 
       <section className="px-5 py-12 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
-        <div className="mx-auto flex max-w-7xl flex-col gap-8 rounded-[2rem] bg-[#1E3A4C] px-7 py-10 text-white sm:px-12 sm:py-14 md:flex-row md:items-end md:justify-between lg:px-16">
+        <div className="story-cta mx-auto flex max-w-7xl flex-col gap-8 rounded-[2rem] bg-[#1E3A4C] px-7 py-10 text-white sm:px-12 sm:py-14 md:flex-row md:items-end md:justify-between lg:px-16">
           <div>
             <Eyebrow light>Have a story worth sharing?</Eyebrow>
             <h2 className="max-w-2xl font-serif text-4xl leading-[1.02] tracking-[-0.055em] sm:text-5xl lg:text-6xl">
